@@ -1,6 +1,6 @@
 
-Title of PRoject :- A Techno-Economic Assessment Solar Energy Application in Agriculture: (A Case study of Nashik District)
-Below are the documentation of Project
+******Title of PRoject :- A Techno-Economic Assessment Solar Energy Application in Agriculture: (A Case study of Nashik District)******
+******Below are the documentation of Project******
 
 1.The Pdf file of the project.
 [Project.pdf](https://github.com/Mayur-43/Project-Case-Study-Nashik-District-/files/11318943/Project.pdf)
