@@ -1,5 +1,5 @@
 
-******Title of PRoject :- A Techno-Economic Assessment Solar Energy Application in Agriculture: (A Case study of Nashik District)******
+******Title of Project :- A Techno-Economic Assessment Solar Energy Application in Agriculture: (A Case study of Nashik District)******
 ******Below are the documentation of Project******
 
 1.The Pdf file of the project.
